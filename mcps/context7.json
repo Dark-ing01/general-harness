@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["@upstash/context7-mcp"],
+      "description": "Fetch up-to-date documentation for libraries and frameworks"
+    }
+  }
+}
