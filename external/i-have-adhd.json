@@ -1,0 +1,6 @@
+{
+  "name": "i-have-adhd",
+  "description": "Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke with /i-have-adhd; stays on until \"stop adhd mode\".",
+  "github": "https://github.com/ayghri/i-have-adhd",
+  "install": "Review the INSTALL.md at https://github.com/ayghri/i-have-adhd/blob/main/INSTALL.md and follow the instructions for your agent harness. For Pi: run `pi install https://github.com/ayghri/i-have-adhd`, start a new session, and invoke with `/i-have-adhd`."
+}
